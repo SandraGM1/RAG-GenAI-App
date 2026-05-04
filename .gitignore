@@ -1,0 +1,6 @@
+.env
+app/.env
+__pycache__/
+app/__pycache__/
+*.db
+vectorstore/

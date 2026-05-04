@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-chroma
+langchain-ollama
+langchain-text-splitters
+chromadb
+pypdf
+python-dotenv
+sqlalchemy
+pydantic
